@@ -1,0 +1,3 @@
+this lib create for lite development use lang c/c++
+->>    vector
+...
